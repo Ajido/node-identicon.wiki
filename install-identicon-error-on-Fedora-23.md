@@ -1,4 +1,4 @@
-help please with this error.
+please help with this error.
 
 npm WARN package.json fs@0.0.2 No description
 npm WARN package.json fs@0.0.2 No repository field.
